@@ -6,12 +6,12 @@
     <modelVersion>4.0.0</modelVersion>
 
     <groupId>ar.edu.unnoba</groupId>
-    <artifactId>analizador_lexico_sintactico</artifactId>
+    <artifactId>compilador_ast</artifactId>
     <version>1.0-SNAPSHOT</version>
     <packaging>jar</packaging>
 
-    <name>Compilador - Analizador Léxico + Sintáctico</name>
-    <description>Analizador léxico y sintáctico de ejemplo con JFlex y java-cup - UNNOBA 2026</description>
+    <name>Compilador - Analizador Léxico + Sintáctico + Generador AST</name>
+    <description>Analizador léxico y sintáctico más generación de AST de ejemplo con JFlex y java-cup - UNNOBA 2026</description>
 
     <properties>
         <maven.compiler.source>21</maven.compiler.source>
@@ -68,8 +68,7 @@
                 <configuration>
                     <archive>
                         <manifest>
-                            <!-- Cambiar a Main_lexer o Main_parser según lo que se quiera ejecutar -->
-                            <mainClass>ejemplo.jflex.Main_parser</mainClass>
+                            <mainClass>Main</mainClass>
                         </manifest>
                     </archive>
                 </configuration>
